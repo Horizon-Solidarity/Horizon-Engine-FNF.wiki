@@ -31,45 +31,41 @@ Folder Name | Description
 
 ## Content Metadata
 
-📁content/📁myMod/_flxcont_meta.json
+📁content/📁Zside/_flxcont_meta.json
 ``` json
 {
-    "modName": "Your Mod name",
-    "description": "Description for the Mod",
-    "iconPath": "",
-    "headerPath": "",
+    "modName": "Friday Night Funkin': Zside",
+    "description": "FNF Remix mod",
+    "iconPath": "game/icon",
+    "headerPath": "game/header",
     "contributor": [
         {
-            "name": "Your Name",
-            "icons": "iconImagePath",
-            "about": "Section name",
-            "role": "Role",
+            "name": "Youbadao",
+            "icons": "youba",
+            "about": "Developer",
+            "role": "Director, Artist, Animator, Coder, Composer",
             "email": "Mail address",
             "website": "URL",
-            "description": "Note"
+            "description": "Yea it's me haha."
         }
     ],
     "warningsStartSetting": {
-        "settingStateVisible": false,
+        "settingStateVisible": true,
         "flashing": true,
         "lowQuality": false,
-        "richPresence": false
+        "richPresence": false,
+        "language": "en-US"
     },
-    "mod_version": "0.8.3",
+    "mod_version": "1.0.0",
     "global": false,
     "reload": false,
     "apiChanger": {
-        "windowTitle": "Friday Noght Funkin'",
+        "windowTitle": "Friday Night Funkin': Zside",
         "discordClientID": "",
-        "iconFilePath": ""
+        "iconFilePath": "game/window/windIcon"
     },
 
-    "dependencies": [
-        {"subModNameA": "1.0.0", "optional": false},
-        {"subModNameA": "2.3.1", "optional": true}
-    ],
-
-    "api_version": "0.0.1",
-    "license": ""
+    "api_version": "1.0.0",
+    "license": "Apache-2.0"
 }
 ```
