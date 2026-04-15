@@ -13,6 +13,11 @@ The mod folder can contain various subfolders, each enabling different functions
 
 ### Folder Name
 The following are folders that can be included in the mod folder:
+flowchart LR
+
+  YOUR_MOD —-> DATA_DIR[data]
+  YOUR_MOD —-> IMAGES[images]
+  YOUR_MOD{myMod} ==> METADATA[meta.json]@{shape: card}
 
 Folder Name | Description
 -------------|-------------|
