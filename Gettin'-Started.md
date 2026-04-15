@@ -25,15 +25,16 @@ flowchart LR
 
     YOUR_MOD --> SONGS[songs];
 
-    DATA_DIR --> CHAR_DIR[characters];
-
-    CHAR_DIR ==> (char-name).json@{shape: card};
+    DATA_DIR --> CHAR_DIR[characters] ==> char-name.json@{shape: card};
+    DATA_DIR --> EVENT_DIR[events] ==> EventName.json@{shape: card};
+    DATA_DIR --> LANG[languages] ==> ur-LN.json@{shape: card};
+    DATA_DIR --> LV[levels] ==> yourweek.json@{shape: card};
 
     IMAGES --> SHARED[shared] ==> sheet/atlas_here@{shape: card};
     IMAGES --> ICONS[icons];
     IMAGES ==> images_here@{shape: card};
 
-    ICONS --> C_ICON[(character_name)];
+    ICONS --> C_ICON[character_name];
 
     C_ICON ==> icon_image_here@{shape: card};
     C_ICON ==> metadata.json@{shape: card};
@@ -43,17 +44,17 @@ flowchart LR
     SONG --> AUDIO[audio];
     SONG --> DATA[data];
 
-    AUDIO ==> Voices-(character_suffix).ogg (x Number of People)@{shape: card};
+    AUDIO ==> Voices-character-name.ogg@{shape: card};
     AUDIO ==> Inst.ogg@{shape: card};
     AUDIO ==> track.json@{shape: card};
 
-    DATA ==> metadata.json@{shape: card};
+    DATA ==> CHART_META[metadata.json]@{shape: card};
     DATA --> CHART[charts];
 
-    CHART --> V_CHART[(chart_variation)];
-    CHART ==> (difficulty).json@{shape: card};
+    CHART --> V_CHART[chart_variation];
+    CHART ==> difficulty.json@{shape: card};
 
-    V_CHART ==> (difficulty).json@{shape: card};
+    V_CHART ==> difficulty.json@{shape: card};
 ```
 
 
