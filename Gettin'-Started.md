@@ -14,7 +14,7 @@ The mod folder can contain various subfolders, each enabling different functions
 ### Folder Name
 The following are folders that can be included in the mod folder:
 
-flowchart LR
+```marmaid
 
     CONTENT_DIR[content] --> YOUR_MOD[myMod]
 
@@ -53,7 +53,7 @@ flowchart LR
     CHART ==> (difficulty).json@{shape: card}
 
     V_CHART ==> (difficulty).json@{shape: card}
-
+```
 
 
 Folder Name | Description
