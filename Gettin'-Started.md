@@ -16,9 +16,31 @@ The following are folders that can be included in the mod folder:
 
 flowchart LR
 
-  YOUR_MOD —-> DATA_DIR[data]
-  YOUR_MOD —-> IMAGES[images]
-  YOUR_MOD{myMod} ==> METADATA[meta.json]@{shape: card}
+ CONTENT_DIR[content] --> YOUR_MOD[myMod]
+
+ YOUR_MOD --> DATA_DIR[data]
+ YOUR_MOD --> IMAGES[images]
+ YOUR_MOD ==> meta.json@{shape: card}
+
+ YOUR_MOD --> SONGS[songs]
+
+ SONGS --> SONG[song_name]
+
+ SONG --> AUDIO[audio]
+ SONG --> DATA[data]
+
+ AUDIO --> Voices-(character_suffix).ogg (x Number of People)@{shape: card}
+ AUDIO --> Inst.ogg@{shape: card}
+ AUDIO --> track.json@{shape: card}
+
+ DATA --> metadata.json@{shape: card}
+ DATA --> CHART[charts]
+
+ CHART --> V_CHART[(chart_variation)]
+ CHART --> (difficulty).json@{shape: card}
+
+ V_CHART --> (difficulty).json@{shape: card}
+
 
 
 Folder Name | Description
