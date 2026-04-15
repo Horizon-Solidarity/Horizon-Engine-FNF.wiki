@@ -16,43 +16,43 @@ The following are folders that can be included in the mod folder:
 
 flowchart LR
 
- CONTENT_DIR[content] --> YOUR_MOD[myMod]
+    CONTENT_DIR[content] --> YOUR_MOD[myMod]
 
- YOUR_MOD --> DATA_DIR[data]
- YOUR_MOD --> IMAGES[images]
- YOUR_MOD ==> meta.json@{shape: card}
+    YOUR_MOD --> DATA_DIR[data]
+    YOUR_MOD --> IMAGES[images]
+    YOUR_MOD ==> meta.json@{shape: card}
 
- YOUR_MOD --> SONGS[songs]
+    YOUR_MOD --> SONGS[songs]
 
- DATA_DIR --> CHAR_DIR[characters]
+    DATA_DIR --> CHAR_DIR[characters]
 
- CHAR_DIR ==> (char-name).json@{shape: card}
+    CHAR_DIR ==> (char-name).json@{shape: card}
 
- IMAGES --> SHARED[shared] ==> sheet/atlas_here@{shape: card}
- IMAGES --> ICONS[icons]
- IMAGES ==> images_here@{shape: card}
+    IMAGES --> SHARED[shared] ==> sheet/atlas_here@{shape: card}
+    IMAGES --> ICONS[icons]
+    IMAGES ==> images_here@{shape: card}
 
- ICONS --> C_ICON[(character_name)]
+    ICONS --> C_ICON[(character_name)]
 
- C_ICON ==> icon_image_here@{shape: card}
- C_ICON ==> metadata.json@{shape: card}
+    C_ICON ==> icon_image_here@{shape: card}
+    C_ICON ==> metadata.json@{shape: card}
 
- SONGS --> SONG[song_name]
+    SONGS --> SONG[song_name]
 
- SONG --> AUDIO[audio]
- SONG --> DATA[data]
+    SONG --> AUDIO[audio]
+    SONG --> DATA[data]
 
- AUDIO ==> Voices-(character_suffix).ogg (x Number of People)@{shape: card}
- AUDIO ==> Inst.ogg@{shape: card}
- AUDIO ==> track.json@{shape: card}
+    AUDIO ==> Voices-(character_suffix).ogg (x Number of People)@{shape: card}
+    AUDIO ==> Inst.ogg@{shape: card}
+    AUDIO ==> track.json@{shape: card}
 
- DATA ==> metadata.json@{shape: card}
- DATA --> CHART[charts]
+    DATA ==> metadata.json@{shape: card}
+    DATA --> CHART[charts]
 
- CHART --> V_CHART[(chart_variation)]
- CHART ==> (difficulty).json@{shape: card}
+    CHART --> V_CHART[(chart_variation)]
+    CHART ==> (difficulty).json@{shape: card}
 
- V_CHART ==> (difficulty).json@{shape: card}
+    V_CHART ==> (difficulty).json@{shape: card}
 
 
 
